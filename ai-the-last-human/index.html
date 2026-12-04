@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI: The Last Human</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<header id="hud"><span>Score <b id="hs">0</b></span><span>Best <b id="hb">0</b></span><span>Threat <b id="hl">1</b></span><span>Robots <b id="hr">0</b></span></header>
+<div id="stage"><canvas id="game" width="800" height="672"></canvas>
+<section class="panel" id="menu"><h1>AI: The Last Human</h1><p>Collect data. Outrun the security robots.<br>Move: WASD, ZQSD or arrow keys. Pause: Esc or P.</p><button id="b-start" class="primary">Start game</button></section>
+<section class="panel hidden" id="paused"><h2>Game paused</h2><p>The simulation has been suspended.</p><button id="b-resume" class="primary">Resume game</button><button id="b-restart">Restart</button><button id="b-menu">Main menu</button><p class="hint">Press Esc or P to resume</p></section>
+<section class="panel hidden" id="over"><h2>Game over</h2><dl id="stats"></dl><button id="b-again" class="primary">Play again</button><a id="museum" class="btn" href="#">Back to all games</a></section>
+</div></main>
+<script src="js/maze.js"></script><script src="js/collision.js"></script><script src="js/pathfinding.js"></script>
+<script src="js/difficulty.js"></script><script src="js/sprites.js"></script><script src="js/player.js"></script>
+<script src="js/robot.js"></script><script src="js/collectibles.js"></script><script src="js/ui.js"></script>
+<script src="js/game.js"></script><script src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUMAN.EXE | 2046</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>HUMAN<span>.EXE</span></h1>
+            <p>THE LAST HUMAN MISSION // YEAR 2046</p>
+        </header>
+
+        <div class="hud">
+            <div>❤️ Lives: <span id="lives">3</span></div>
+            <div>⏱ Time: <span id="timer">180</span></div>
+            <div>👤 Rescued: <span id="rescued">0/3</span></div>
+            <div>⚡ Cloak: <span id="cloak">READY</span></div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+            <div id="message" class="message">
+                <h2>HUMAN.EXE</h2>
+                <p>INFILTRATE THE NEXUS FACILITY</p>
+                <button id="startButton">START MISSION</button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <span>WASD / ARROWS: MOVE</span>
+            <span>E: INTERACT</span>
+            <span>SPACE: INVISIBILITY</span>
+            <span>ESC: PAUSE</span>
+        </div>
+
+        <p class="objective">
+            OBJECTIVE: RESCUE 3 HUMANS AND REACH THE EXIT.
+        </p>
+
+        <p class="objective"><a href="../index.html" style="color:#8498b8">&larr; BACK TO ALL GAMES</a></p>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
